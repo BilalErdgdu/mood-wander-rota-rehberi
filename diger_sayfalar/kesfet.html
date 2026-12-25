@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hava durumu, bütçe, vize durumu ve favorilere göre şehirleri filtrele; 2 günlük gezi planlarını incele.">
+  <title>Rota Bul | Mood &amp; Wander - Rota Rehberi</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">İçeriğe geç</a>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="../index.html" class="brand" aria-label="Mood and Wander Ana Sayfa">
+        <span class="brand-badge" aria-hidden="true">MW</span>
+        <span>Mood &amp; Wander</span>
+      </a>
+      <nav aria-label="Ana menü">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="../index.html">Ana Sayfa</a></li>
+          <li><a href="kesfet.html" class="active" aria-current="page">Rota Bul</a></li>
+          <li><a href="rehber.html">Seyahat Rehberi</a></li>
+          <li><a href="hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="iletisim.html">Şehir Öner & İletişim</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="theme-btn" id="themeToggle" aria-pressed="false">🌙 Koyu Tema</button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Menüyü aç veya kapat">☰ Menü</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <h1>Moduna Göre Rota Bul</h1>
+        <p>Kategori seç, arama yap veya bütçeye göre sırala. Kartlardaki detay butonuna tıklayarak 2 günlük gezi planını açabilirsin.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-panel" aria-label="Rota filtreleme paneli">
+          <div class="filter-controls-row">
+            <div class="control-group">
+              <label for="searchCity">Şehir veya ülke ara</label>
+              <input type="search" id="searchCity" placeholder="Örn: Belgrad, Fransa, vizesiz...">
+            </div>
+            <div class="control-group">
+              <label for="visaFilter">Vize durumu</label>
+              <select id="visaFilter">
+                <option value="all">Tümü</option>
+                <option value="vizesiz">Vizesiz</option>
+                <option value="vizeli">Vizeli</option>
+              </select>
+            </div>
+            <div class="control-group">
+              <label for="sortCities">Sıralama</label>
+              <select id="sortCities">
+                <option value="default">Varsayılan</option>
+                <option value="price-asc">Bütçe: Ucuzdan Pahalıya</option>
+                <option value="price-desc">Bütçe: Pahalıdan Ucuza</option>
+                <option value="name-asc">İsim: A → Z</option>
+              </select>
+            </div>
+            <button type="button" class="btn btn-secondary" id="resetFilters">Sıfırla</button>
+          </div>
+
+          <div class="filter-buttons" role="group" aria-label="Mod kategorileri">
+            <button type="button" class="filter-btn active" data-filter="all">Tüm Rotalar</button>
+            <button type="button" class="filter-btn" data-filter="yagmurlu">🌧️ Gri &amp; Yağmurlu</button>
+            <button type="button" class="filter-btn" data-filter="gunesli">☀️ Güneşli</button>
+            <button type="button" class="filter-btn" data-filter="deniz">🏖️ Deniz &amp; Tatil</button>
+            <button type="button" class="filter-btn" data-filter="ucuz">💰 Ekonomik</button>
+            <button type="button" class="filter-btn" data-filter="pahali">💎 Lüks / Pahalı</button>
+            <button type="button" class="filter-btn" data-filter="kultur">🏛️ Kültür &amp; Tarih</button>
+            <button type="button" class="filter-btn" data-filter="favori">♥ Favorilerim</button>
+          </div>
+        </div>
+
+        <div class="results-bar">
+          <span id="resultsCount" aria-live="polite">8 rota listeleniyor</span>
+        </div>
+
+        <div class="city-grid" id="cityGrid">
+          <article class="city-card" data-category="yagmurlu ucuz kultur" data-visa="vizesiz" data-price="2" data-name="Belgrad" data-city="belgrad">
+            <div class="city-thumb">
+              <img src="../images/belgrad.svg" alt="Belgrad Kalemegdan Kalesi ve Tuna Nehri illüstrasyonu" width="800" height="500">
+              <button type="button" class="fav-toggle" data-city="belgrad" aria-label="Belgrad'ı favorilere ekle">♡ Favori</button>
+            </div>
+            <div class="city-body">
+              <h3>Belgrad</h3>
+              <p class="country">Sırbistan • Vizesiz</p>
+              <div class="meta-row">
+                <span class="badge">🌧️ 8°C Yağmurlu</span>
+                <span class="badge badge-accent">Ekonomik</span>
+              </div>
+              <p class="city-desc">Tuna ve Sava nehirlerinin buluştuğu, tarihi dokusuyla uygun bütçeli gri rota.</p>
+              <div class="city-card-footer">
+                <button type="button" class="btn btn-primary open-detail" data-city="belgrad">2 Günlük Planı Gör</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="city-card" data-category="yagmurlu ucuz kultur" data-visa="vizesiz" data-price="1" data-name="Saraybosna" data-city="saraybosna">
+            <div class="city-thumb">
+              <img src="../images/saraybosna.svg" alt="Saraybosna Başçarşı, Sebil ve dağlar illüstrasyonu" width="800" height="500">
+              <button type="button" class="fav-toggle" data-city="saraybosna" aria-label="Saraybosna'yı favorilere ekle">♡ Favori</button>
+            </div>
+            <div class="city-body">
+              <h3>Saraybosna</h3>
+              <p class="country">Bosna-Hersek • Vizesiz</p>
+              <div class="meta-row">
+                <span class="badge">🌫️ 5°C Sisli</span>
+                <span class="badge badge-accent">Çok Ekonomik</span>
+              </div>
+              <p class="city-desc">Dağlarla çevrili tarihi başkent; Başçarşı ve sıcak Boşnak kahvesiyle ünlü.</p>
+              <div class="city-card-footer">
+                <button type="button" class="btn btn-primary open-detail" data-city="saraybosna">2 Günlük Planı Gör</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="city-card" data-category="gunesli deniz kultur" data-visa="vizeli" data-price="3" data-name="Atina" data-city="atina">
+            <div class="city-thumb">
+              <img src="../images/atina.svg" alt="Atina Akropolis ve Parthenon illüstrasyonu" width="800" height="500">
+              <button type="button" class="fav-toggle" data-city="atina" aria-label="Atina'yı favorilere ekle">♡ Favori</button>
+            </div>
+            <div class="city-body">
+              <h3>Atina</h3>
+              <p class="country">Yunanistan • Vizeli</p>
+              <div class="meta-row">
+                <span class="badge">☀️ 24°C Güneşli</span>
+                <span class="badge badge-accent">Orta Bütçe</span>
+              </div>
+              <p class="city-desc">Antik kalıntıları, güneşli havası ve canlı sokaklarıyla klasik Akdeniz kenti.</p>
+              <div class="city-card-footer">
+                <button type="button" class="btn btn-primary open-detail" data-city="atina">2 Günlük Planı Gör</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="city-card" data-category="gunesli pahali deniz" data-visa="vizesiz" data-price="5" data-name="Dubai" data-city="dubai">
+            <div class="city-thumb">
+              <img src="../images/dubai.svg" alt="Dubai gökdelenleri ve Burj Khalifa illüstrasyonu" width="800" height="500">
+              <button type="button" class="fav-toggle" data-city="dubai" aria-label="Dubai'yi favorilere ekle">♡ Favori</button>
+            </div>
+            <div class="city-body">
+              <h3>Dubai</h3>
+              <p class="country">Birleşik Arap Emirlikleri • Vizesiz</p>
+              <div class="meta-row">
+                <span class="badge">☀️ 35°C Çöl Güneşi</span>
+                <span class="badge badge-accent">Lüks / Pahalı</span>
+              </div>
+              <p class="city-desc">Gökdelenleri, lüks otelleri, çöl safarisi ve geniş plajlarıyla modern merkez.</p>
+              <div class="city-card-footer">
+                <button type="button" class="btn btn-primary open-detail" data-city="dubai">2 Günlük Planı Gör</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="city-card" data-category="kultur pahali yagmurlu" data-visa="vizeli" data-price="4" data-name="Paris" data-city="paris">
+            <div class="city-thumb">
+              <img src="../images/paris.svg" alt="Paris Eyfel Kulesi ve Seine Nehri illüstrasyonu" width="800" height="500">
+              <button type="button" class="fav-toggle" data-city="paris" aria-label="Paris'i favorilere ekle">♡ Favori</button>
+            </div>
+            <div class="city-body">
+              <h3>Paris</h3>
+              <p class="country">Fransa • Vizeli</p>
+              <div class="meta-row">
+                <span class="badge">🌧️ 12°C Bulutlu</span>
+                <span class="badge badge-accent">Pahalı</span>
+              </div>
+              <p class="city-desc">Sanat müzeleri, Seine kıyısı ve romantik kafeleriyle Avrupa'nın ikonik başkenti.</p>
+              <div class="city-card-footer">
+                <button type="button" class="btn btn-primary open-detail" data-city="paris">2 Günlük Planı Gör</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="city-card" data-category="deniz gunesli pahali" data-visa="vizesiz" data-price="5" data-name="Maldivler" data-city="maldivler">
+            <div class="city-thumb">
+              <img src="../images/maldivler.svg" alt="Maldivler turkuaz lagün ve su üstü villaları illüstrasyonu" width="800" height="500">
+              <button type="button" class="fav-toggle" data-city="maldivler" aria-label="Maldivler'i favorilere ekle">♡ Favori</button>
+            </div>
+            <div class="city-body">
+              <h3>Maldivler</h3>
+              <p class="country">Maldivler • Vizesiz</p>
+              <div class="meta-row">
+                <span class="badge">☀️ 30°C Tropikal</span>
+                <span class="badge badge-accent">Lüks / Çok Pahalı</span>
+              </div>
+              <p class="city-desc">Turkuaz lagünler, mercan resifleri ve huzurlu su üstü villalarıyla tatil cenneti.</p>
+              <div class="city-card-footer">
+                <button type="button" class="btn btn-primary open-detail" data-city="maldivler">2 Günlük Planı Gör</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="city-card" data-category="yagmurlu kultur ucuz" data-visa="vizeli" data-price="3" data-name="Prag" data-city="prag">
+            <div class="city-thumb">
+              <img src="../images/prag.svg" alt="Prag Karl Köprüsü ve gotik kuleler illüstrasyonu" width="800" height="500">
+              <button type="button" class="fav-toggle" data-city="prag" aria-label="Prag'ı favorilere ekle">♡ Favori</button>
+            </div>
+            <div class="city-body">
+              <h3>Prag</h3>
+              <p class="country">Çekya • Vizeli</p>
+              <div class="meta-row">
+                <span class="badge">🌧️ 9°C Kapalı</span>
+                <span class="badge badge-accent">Orta Bütçe</span>
+              </div>
+              <p class="city-desc">Gotik kuleleri, Karl Köprüsü ve masalsı sokaklarıyla Orta Avrupa'nın gözdesi.</p>
+              <div class="city-card-footer">
+                <button type="button" class="btn btn-primary open-detail" data-city="prag">2 Günlük Planı Gör</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="city-card" data-category="gunesli kultur ucuz" data-visa="vizesiz" data-price="2" data-name="Kapadokya" data-city="kapadokya">
+            <div class="city-thumb">
+              <img src="../images/kapadokya.svg" alt="Kapadokya sıcak hava balonları ve peri bacaları illüstrasyonu" width="800" height="500">
+              <button type="button" class="fav-toggle" data-city="kapadokya" aria-label="Kapadokya'yı favorilere ekle">♡ Favori</button>
+            </div>
+            <div class="city-body">
+              <h3>Kapadokya</h3>
+              <p class="country">Türkiye • Vizesiz (Yurt İçi)</p>
+              <div class="meta-row">
+                <span class="badge">☀️ 20°C Açık</span>
+                <span class="badge badge-accent">Ekonomik / Orta</span>
+              </div>
+              <p class="city-desc">Peri bacaları, yeraltı şehirleri ve gün doğumu balonlarıyla eşsiz yurt içi rota.</p>
+              <div class="city-card-footer">
+                <button type="button" class="btn btn-primary open-detail" data-city="kapadokya">2 Günlük Planı Gör</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="empty-state" id="emptyState">
+          <p>Seçtiğin kriterlere uygun rota bulunamadı. Filtreleri sıfırlayıp tekrar deneyebilirsin.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Şehir Detay Modalı -->
+  <div id="cityModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-content">
+      <button type="button" class="close-btn" id="closeModal" aria-label="Pencereyi kapat">&times;</button>
+      <h2 id="modalTitle">Şehir Adı</h2>
+      <p id="modalCountry" class="country"></p>
+      <p id="modalWeather" class="badge" style="margin-top:0.5rem;"></p>
+      <img id="modalImage" class="modal-hero-img" src="../images/belgrad.svg" alt="">
+      <h3>Örnek 2 Günlük Gezi Planı</h3>
+      <div class="itinerary-box">
+        <p><strong>1. Gün:</strong> <span id="modalDay1"></span></p>
+        <p><strong>2. Gün:</strong> <span id="modalDay2"></span></p>
+        <p><strong>Küçük İpucu:</strong> <span id="modalTip"></span></p>
+      </div>
+    </div>
+  </div>
+
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>© 2026 Mood &amp; Wander — Rota Rehberi | Hazırlayan: Bilal Erdoğdu (25151513020)</p>
+      <div class="footer-links">
+        <a href="../index.html">Ana Sayfa</a>
+        <a href="kesfet.html">Rota Bul</a>
+        <a href="rehber.html">Seyahat Rehberi</a>
+        <a href="iletisim.html">İletişim</a>
+      </div>
+    </div>
+  </footer>
+  <script src="../js/script.js"></script>
+</body>
+</html>

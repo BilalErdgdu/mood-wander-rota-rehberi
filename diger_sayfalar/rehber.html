@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rota karşılaştırma tablosu, vize ve bütçe ipuçları ile interaktif seyahat hazırlık kontrol listesi.">
+  <title>Seyahat Rehberi | Mood &amp; Wander - Rota Rehberi</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">İçeriğe geç</a>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="../index.html" class="brand" aria-label="Mood and Wander Ana Sayfa">
+        <span class="brand-badge" aria-hidden="true">MW</span>
+        <span>Mood &amp; Wander</span>
+      </a>
+      <nav aria-label="Ana menü">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="../index.html">Ana Sayfa</a></li>
+          <li><a href="kesfet.html">Rota Bul</a></li>
+          <li><a href="rehber.html" class="active" aria-current="page">Seyahat Rehberi</a></li>
+          <li><a href="hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="iletisim.html">Şehir Öner & İletişim</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="theme-btn" id="themeToggle" aria-pressed="false">🌙 Koyu Tema</button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Menüyü aç veya kapat">☰ Menü</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <h1>Seyahat Rehberi ve Hazırlık</h1>
+        <p>Rotaları tek tabloda karşılaştır ve yola çıkmadan önce hazırlık kontrol listeni tamamla.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Hızlı Rota Karşılaştırma Tablosu</h2>
+            <p>8 şehrin vize durumu, hava karakteri ve genel bütçe seviyesine göre özeti.</p>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Şehir</th>
+                <th scope="col">Ülke</th>
+                <th scope="col">Vize Durumu</th>
+                <th scope="col">Hava Modu</th>
+                <th scope="col">Bütçe Seviyesi</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Belgrad</td><td>Sırbistan</td><td>Vizesiz</td><td>Gri &amp; Yağmurlu (8°C)</td><td>Ekonomik</td></tr>
+              <tr><td>Saraybosna</td><td>Bosna-Hersek</td><td>Vizesiz</td><td>Sisli &amp; Kapalı (5°C)</td><td>Çok Ekonomik</td></tr>
+              <tr><td>Kapadokya</td><td>Türkiye</td><td>Yurt İçi</td><td>Güneşli &amp; Açık (20°C)</td><td>Ekonomik / Orta</td></tr>
+              <tr><td>Atina</td><td>Yunanistan</td><td>Vizeli</td><td>Güneşli &amp; Açık (24°C)</td><td>Orta</td></tr>
+              <tr><td>Prag</td><td>Çekya</td><td>Vizeli</td><td>Kapalı &amp; Serin (9°C)</td><td>Orta</td></tr>
+              <tr><td>Paris</td><td>Fransa</td><td>Vizeli</td><td>Bulutlu &amp; Romantik (12°C)</td><td>Pahalı</td></tr>
+              <tr><td>Dubai</td><td>BAE</td><td>Vizesiz</td><td>Çöl Güneşi (35°C)</td><td>Lüks / Pahalı</td></tr>
+              <tr><td>Maldivler</td><td>Maldivler</td><td>Vizesiz</td><td>Tropikal Güneş (30°C)</td><td>Lüks / Çok Pahalı</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>İnteraktif Valiz &amp; Hazırlık Listesi</h2>
+            <p>Her maddeyi işaretledikçe hazırlık ilerlemen otomatik olarak güncellenir.</p>
+          </div>
+        </div>
+
+        <div class="checklist-box">
+          <p class="checklist-progress" id="packingProgress" aria-live="polite">Hazırlık durumu: 0 / 8 tamamlandı</p>
+          <ul class="checklist" id="packingChecklist">
+            <li><label><input type="checkbox"><span>Pasaport / Kimlik ve gerekli belgeler</span></label></li>
+            <li><label><input type="checkbox"><span>Uçak ve konaklama rezervasyon çıktıları</span></label></li>
+            <li><label><input type="checkbox"><span>Seyahat sağlık sigortası bilgisi</span></label></li>
+            <li><label><input type="checkbox"><span>Hava moduna uygun giysi ve şemsiye</span></label></li>
+            <li><label><input type="checkbox"><span>Telefon şarj aleti ve taşınabilir güç kaynağı</span></label></li>
+            <li><label><input type="checkbox"><span>Priz dönüştürücü adaptör</span></label></li>
+            <li><label><input type="checkbox"><span>Çevrimdışı harita ve temel ilaç çantası</span></label></li>
+            <li><label><input type="checkbox"><span>Banka kartı / yerel para birimi</span></label></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>© 2026 Mood &amp; Wander — Rota Rehberi | Hazırlayan: Bilal Erdoğdu (25151513020)</p>
+      <div class="footer-links">
+        <a href="../index.html">Ana Sayfa</a>
+        <a href="kesfet.html">Rota Bul</a>
+        <a href="rehber.html">Seyahat Rehberi</a>
+        <a href="iletisim.html">İletişim</a>
+      </div>
+    </div>
+  </footer>
+  <script src="../js/script.js"></script>
+</body>
+</html>

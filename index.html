@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mood & Wander Rota Rehberi: Hava durumu, bütçe ve ruh haline göre sana en uygun seyahat şehirlerini kolayca keşfet.">
+  <title>Mood &amp; Wander - Rota Rehberi | Ana Sayfa</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">İçeriğe geç</a>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand" aria-label="Mood and Wander Ana Sayfa">
+        <span class="brand-badge" aria-hidden="true">MW</span>
+        <span>Mood &amp; Wander</span>
+      </a>
+      <nav aria-label="Ana menü">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="active" aria-current="page">Ana Sayfa</a></li>
+          <li><a href="diger_sayfalar/kesfet.html">Rota Bul</a></li>
+          <li><a href="diger_sayfalar/rehber.html">Seyahat Rehberi</a></li>
+          <li><a href="diger_sayfalar/hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="diger_sayfalar/iletisim.html">Şehir Öner & İletişim</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="theme-btn" id="themeToggle" aria-pressed="false">🌙 Koyu Tema</button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Menüyü aç veya kapat">☰ Menü</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-eyebrow">Ruh haline göre dünya rotaları</span>
+          <h1>Modunu seç, sıradaki şehrini hemen keşfet.</h1>
+          <p>Yağmurlu ve sakin bir hafta sonu mu arıyorsun, yoksa güneşli bir deniz tatili mi? Mood &amp; Wander bütçene, vize tercihine ve hava moduna göre sana en uygun şehirleri listeler.</p>
+          <div class="hero-actions">
+            <a href="diger_sayfalar/kesfet.html" class="btn btn-primary">Rota Bulmaya Başla</a>
+            <a href="diger_sayfalar/rehber.html" class="btn btn-outline-light">Seyahat Rehberini İncele</a>
+          </div>
+        </div>
+
+        <aside class="hero-preview-card" aria-label="Hızlı mod seçimi">
+          <h2>Hızlı Mod Seçimi</h2>
+          <div class="mood-shortcut-grid">
+            <a href="diger_sayfalar/kesfet.html?mod=yagmurlu" class="mood-shortcut">
+              🌧️ Gri &amp; Yağmurlu
+              <span>Belgrad, Saraybosna, Paris, Prag</span>
+            </a>
+            <a href="diger_sayfalar/kesfet.html?mod=gunesli" class="mood-shortcut">
+              ☀️ Güneşli &amp; Açık
+              <span>Atina, Dubai, Maldivler, Kapadokya</span>
+            </a>
+            <a href="diger_sayfalar/kesfet.html?mod=ucuz" class="mood-shortcut">
+              💰 Ekonomik Rotalar
+              <span>Uygun bütçeli kaçamaklar</span>
+            </a>
+            <a href="diger_sayfalar/kesfet.html?mod=pahali" class="mood-shortcut">
+              💎 Lüks &amp; Özel
+              <span>Konfor odaklı tatil önerileri</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Öne Çıkan Rotalar</h2>
+            <p>En çok tercih edilen şehirlerden üç örnek. Tüm 8 şehri filtrelemek için Rota Bul sayfasına geçebilirsin.</p>
+          </div>
+          <a href="diger_sayfalar/kesfet.html" class="btn btn-secondary">Tüm Rotaları Gör →</a>
+        </div>
+
+        <div class="city-grid">
+          <article class="city-card">
+            <div class="city-thumb">
+              <img src="images/belgrad.svg" alt="Belgrad Kalemegdan Kalesi ve Tuna Nehri illüstrasyonu" width="800" height="500">
+            </div>
+            <div class="city-body">
+              <h3>Belgrad</h3>
+              <p class="country">Sırbistan • Vizesiz</p>
+              <div class="meta-row">
+                <span class="badge">🌧️ 8°C Yağmurlu</span>
+                <span class="badge badge-accent">Ekonomik</span>
+              </div>
+              <p class="city-desc">Tuna ve Sava nehirlerinin buluştuğu, tarihi sokaklarıyla uygun bütçeli gri rota.</p>
+            </div>
+          </article>
+
+          <article class="city-card">
+            <div class="city-thumb">
+              <img src="images/atina.svg" alt="Atina Akropolis ve Parthenon illüstrasyonu" width="800" height="500">
+            </div>
+            <div class="city-body">
+              <h3>Atina</h3>
+              <p class="country">Yunanistan • Vizeli</p>
+              <div class="meta-row">
+                <span class="badge">☀️ 24°C Güneşli</span>
+                <span class="badge badge-accent">Orta Bütçe</span>
+              </div>
+              <p class="city-desc">Antik kalıntıları, güneşli havası ve Ege mutfağıyla kültür dolu Akdeniz kenti.</p>
+            </div>
+          </article>
+
+          <article class="city-card">
+            <div class="city-thumb">
+              <img src="images/kapadokya.svg" alt="Kapadokya sıcak hava balonları ve peri bacaları illüstrasyonu" width="800" height="500">
+            </div>
+            <div class="city-body">
+              <h3>Kapadokya</h3>
+              <p class="country">Türkiye • Vizesiz (Yurt İçi)</p>
+              <div class="meta-row">
+                <span class="badge">☀️ 20°C Açık</span>
+                <span class="badge badge-accent">Orta Bütçe</span>
+              </div>
+              <p class="city-desc">Gün doğumu balon uçuşları ve benzersiz vadileriyle yurt içindeki en özel deneyim.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Nasıl Çalışır?</h2>
+            <p>Üç basit adımda ruh haline en uygun seyahat planına ulaşabilirsin.</p>
+          </div>
+        </div>
+        <div class="info-grid">
+          <article class="info-card">
+            <h3>1. Modunu Belirle</h3>
+            <p>Güneşli, yağmurlu, deniz tatili, kültür &amp; tarih ya da bütçe kategorilerinden sana uyanı seç.</p>
+          </article>
+          <article class="info-card">
+            <h3>2. Karşılaştır ve Kaydet</h3>
+            <p>Vize durumuna göre filtrele, şehirleri fiyata göre sırala ve beğendiklerini favorilerine ekle.</p>
+          </article>
+          <article class="info-card">
+            <h3>3. Planını Hazırla</h3>
+            <p>2 günlük örnek gezi programını aç, valiz kontrol listesini işaretle ve yola çıkmaya hazırlan.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>© 2026 Mood &amp; Wander — Rota Rehberi | Hazırlayan: Bilal Erdoğdu (25151513020)</p>
+      <div class="footer-links">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="diger_sayfalar/kesfet.html">Rota Bul</a>
+        <a href="diger_sayfalar/rehber.html">Seyahat Rehberi</a>
+        <a href="diger_sayfalar/iletisim.html">İletişim</a>
+      </div>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

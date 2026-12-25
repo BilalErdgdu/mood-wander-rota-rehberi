@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Paris Eyfel Kulesi ve Seine Nehri illüstrasyonu">
+  <defs>
+    <linearGradient id="sky5" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#312e81"/>
+      <stop offset="55%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#fbcfe8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky5)"/>
+  <!-- Bulutlar -->
+  <ellipse cx="180" cy="120" rx="100" ry="26" fill="#fce7f3" opacity="0.28"/>
+  <ellipse cx="620" cy="145" rx="120" ry="30" fill="#e0e7ff" opacity="0.25"/>
+  <!-- Eyfel Kulesi -->
+  <g fill="#1e1b4b">
+    <path d="M394 58 L406 58 L412 195 L436 285 L478 375 L446 375 L418 300 Q400 282 382 300 L354 375 L322 375 L364 285 L388 195 Z"/>
+    <rect x="364" y="205" width="72" height="10"/>
+    <rect x="344" y="275" width="112" height="12"/>
+  </g>
+  <!-- Haussmann binaları -->
+  <g fill="#312e81" opacity="0.88">
+    <rect x="35" y="295" width="120" height="85"/><rect x="165" y="310" width="95" height="70"/>
+    <rect x="540" y="305" width="115" height="75"/><rect x="665" y="290" width="110" height="90"/>
+  </g>
+  <!-- Sokak lambası ışıkları -->
+  <g fill="#fef08a" opacity="0.85">
+    <circle cx="95" cy="362" r="4"/><circle cx="212" cy="362" r="4"/>
+    <circle cx="595" cy="362" r="4"/><circle cx="710" cy="362" r="4"/>
+  </g>
+  <!-- Seine Nehri -->
+  <rect y="375" width="800" height="125" fill="#1e1b4b"/>
+  <g stroke="#f472b6" stroke-width="2" opacity="0.4">
+    <line x1="350" y1="395" x2="450" y2="395"/><line x1="368" y1="415" x2="432" y2="415"/>
+    <line x1="382" y1="435" x2="418" y2="435"/>
+  </g>
+  <text x="36" y="458" font-family="sans-serif" font-size="30" font-weight="700" fill="#ffffff" letter-spacing="2">PARİS</text>
+  <text x="36" y="482" font-family="sans-serif" font-size="14" fill="#e0e7ff">Fransa • Eyfel Kulesi &amp; Seine</text>
+</svg>

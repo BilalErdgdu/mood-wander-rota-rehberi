@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Belgrad Kalemegdan ve Tuna Nehri illüstrasyonu">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="60%" stop-color="#64748b"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <!-- Bulutlar -->
+  <ellipse cx="180" cy="110" rx="110" ry="34" fill="#cbd5e1" opacity="0.28"/>
+  <ellipse cx="260" cy="100" rx="70" ry="26" fill="#e2e8f0" opacity="0.22"/>
+  <ellipse cx="590" cy="95" rx="130" ry="38" fill="#cbd5e1" opacity="0.25"/>
+  <!-- Yağmur çizgileri -->
+  <g stroke="#e2e8f0" stroke-width="1.5" opacity="0.35">
+    <line x1="90" y1="150" x2="75" y2="210"/><line x1="170" y1="170" x2="155" y2="230"/>
+    <line x1="250" y1="140" x2="235" y2="200"/><line x1="360" y1="160" x2="345" y2="220"/>
+    <line x1="470" y1="130" x2="455" y2="190"/><line x1="560" y1="155" x2="545" y2="215"/>
+    <line x1="650" y1="140" x2="635" y2="200"/><line x1="720" y1="175" x2="705" y2="235"/>
+  </g>
+  <!-- Uzak tepe -->
+  <path d="M0 320 Q200 250 420 300 T800 285 L800 370 L0 370 Z" fill="#3f4d5e"/>
+  <!-- Kalemegdan Kalesi ve Surları -->
+  <rect x="140" y="255" width="230" height="90" fill="#2c3746"/>
+  <rect x="175" y="205" width="48" height="140" fill="#232d3a"/>
+  <polygon points="170,205 199,165 228,205" fill="#1b232e"/>
+  <rect x="270" y="220" width="75" height="125" fill="#27313f"/>
+  <rect x="270" y="212" width="14" height="10" fill="#27313f"/>
+  <rect x="292" y="212" width="14" height="10" fill="#27313f"/>
+  <rect x="314" y="212" width="14" height="10" fill="#27313f"/>
+  <!-- Pobednik Anıtı silüeti -->
+  <rect x="468" y="245" width="12" height="95" fill="#1e293b"/>
+  <circle cx="474" cy="236" r="6" fill="#1e293b"/>
+  <line x1="474" y1="226" x2="474" y2="245" stroke="#1e293b" stroke-width="5"/>
+  <!-- Köprü -->
+  <path d="M510 340 L800 340" stroke="#1e293b" stroke-width="10"/>
+  <path d="M540 340 Q640 280 740 340" fill="none" stroke="#1e293b" stroke-width="5"/>
+  <!-- Tuna ve Sava nehirleri -->
+  <rect y="345" width="800" height="155" fill="url(#water)"/>
+  <!-- Sıcak pencere ışıkları ve yansımalar -->
+  <g fill="#f59e0b" opacity="0.85">
+    <rect x="193" y="232" width="8" height="13" rx="2"/>
+    <rect x="290" y="260" width="9" height="14" rx="2"/>
+    <rect x="314" y="260" width="9" height="14" rx="2"/>
+    <rect x="225" y="290" width="8" height="12" rx="2"/>
+    <rect x="345" y="295" width="8" height="12" rx="2"/>
+  </g>
+  <g stroke="#f59e0b" stroke-width="2" opacity="0.35">
+    <line x1="185" y1="365" x2="210" y2="365"/><line x1="285" y1="378" x2="325" y2="378"/>
+    <line x1="192" y1="395" x2="205" y2="395"/><line x1="295" y1="412" x2="318" y2="412"/>
+  </g>
+  <text x="36" y="458" font-family="sans-serif" font-size="30" font-weight="700" fill="#f8fafc" letter-spacing="2">BELGRAD</text>
+  <text x="36" y="482" font-family="sans-serif" font-size="14" fill="#cbd5e1">Sırbistan • Kalemegdan &amp; Tuna</text>
+</svg>

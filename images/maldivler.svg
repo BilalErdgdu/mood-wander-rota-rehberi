@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Maldivler turkuaz deniz ve su üstü villaları illüstrasyonu">
+  <defs>
+    <linearGradient id="sky6" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0891b2"/>
+      <stop offset="60%" stop-color="#67e8f9"/>
+      <stop offset="100%" stop-color="#ecfeff"/>
+    </linearGradient>
+    <linearGradient id="lagoon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="55%" stop-color="#0d9488"/>
+      <stop offset="100%" stop-color="#115e59"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky6)"/>
+  <circle cx="155" cy="105" r="46" fill="#fef08a"/>
+  <!-- Lagün denizi -->
+  <rect y="255" width="800" height="245" fill="url(#lagoon)"/>
+  <!-- İskele ve su üstü villalar -->
+  <rect x="0" y="330" width="610" height="12" fill="#78350f"/>
+  <g>
+    <rect x="210" y="280" width="90" height="46" fill="#fef3c7"/>
+    <polygon points="196,280 255,240 314,280" fill="#92400e"/>
+    <rect x="225" y="326" width="8" height="28" fill="#451a03"/>
+    <rect x="278" y="326" width="8" height="28" fill="#451a03"/>
+  </g>
+  <g>
+    <rect x="375" y="272" width="104" height="52" fill="#fef3c7"/>
+    <polygon points="360,272 427,228 494,272" fill="#78350f"/>
+    <rect x="392" y="324" width="8" height="30" fill="#451a03"/>
+    <rect x="454" y="324" width="8" height="30" fill="#451a03"/>
+  </g>
+  <g>
+    <rect x="550" y="282" width="88" height="44" fill="#fef3c7"/>
+    <polygon points="538,282 594,244 650,282" fill="#92400e"/>
+    <rect x="566" y="326" width="8" height="28" fill="#451a03"/>
+    <rect x="615" y="326" width="8" height="28" fill="#451a03"/>
+  </g>
+  <!-- Palmiye yaprakları sağda -->
+  <path d="M745 500 Q725 360 695 250" stroke="#713f12" stroke-width="14" fill="none"/>
+  <g fill="#15803d">
+    <ellipse cx="660" cy="240" rx="52" ry="12" transform="rotate(-22 660 240)"/>
+    <ellipse cx="730" cy="236" rx="48" ry="12" transform="rotate(18 730 236)"/>
+    <ellipse cx="695" cy="215" rx="44" ry="10" transform="rotate(-65 695 215)"/>
+  </g>
+  <!-- Dalga çizgileri -->
+  <g stroke="#cffafe" stroke-width="2" opacity="0.45" fill="none">
+    <path d="M40 385 Q90 375 140 385 T240 385"/>
+    <path d="M320 405 Q370 395 420 405 T520 405"/>
+  </g>
+  <text x="36" y="458" font-family="sans-serif" font-size="30" font-weight="700" fill="#ffffff" letter-spacing="2">MALDİVLER</text>
+  <text x="36" y="482" font-family="sans-serif" font-size="14" fill="#ccfbf1">Hint Okyanusu • Su Üstü Villaları</text>
+</svg>

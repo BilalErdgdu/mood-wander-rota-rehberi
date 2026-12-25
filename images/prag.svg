@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Prag Eski Şehir kuleleri ve Karl Köprüsü illüstrasyonu">
+  <defs>
+    <linearGradient id="sky7" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="55%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#d6d3d1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky7)"/>
+  <!-- Gotik kuleler -->
+  <g fill="#292524">
+    <rect x="170" y="210" width="52" height="145"/><polygon points="164,210 196,125 228,210"/>
+    <rect x="245" y="235" width="90" height="120"/><polygon points="240,235 290,190 340,235" fill="#7f1d1d"/>
+    <rect x="360" y="195" width="58" height="160"/><polygon points="354,195 389,110 424,195"/>
+    <rect x="440" y="245" width="105" height="110"/><polygon points="435,245 492,202 550,245" fill="#9a3412"/>
+    <rect x="570" y="205" width="50" height="150"/><polygon points="564,205 595,120 626,205"/>
+  </g>
+  <!-- Karl Köprüsü kemerleri -->
+  <path d="M0 355 L800 355 L800 410 L0 410 Z" fill="#1c1917"/>
+  <path d="M60 410 Q140 345 220 410 Z" fill="#334155"/>
+  <path d="M270 410 Q350 345 430 410 Z" fill="#334155"/>
+  <path d="M480 410 Q560 345 640 410 Z" fill="#334155"/>
+  <rect y="405" width="800" height="95" fill="#0f172a"/>
+  <g fill="#fbbf24" opacity="0.85">
+    <circle cx="145" cy="348" r="5"/><circle cx="355" cy="348" r="5"/><circle cx="565" cy="348" r="5"/>
+  </g>
+  <text x="36" y="458" font-family="sans-serif" font-size="30" font-weight="700" fill="#f8fafc" letter-spacing="2">PRAG</text>
+  <text x="36" y="482" font-family="sans-serif" font-size="14" fill="#cbd5e1">Çekya • Karl Köprüsü &amp; Gotik Kuleler</text>
+</svg>
